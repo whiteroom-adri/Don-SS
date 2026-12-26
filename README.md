@@ -43,13 +43,13 @@ The report is not sent anywhere: the player decides whether to share it.
 
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
-- Version 4.0 is a beta: tested on a Mac, compiled for Windows but not run there yet.
+- Version 4.2 is a beta: scanned on a Mac, compiled for Windows but not run there yet. Version 4.1, with the same checks, was run on Windows 11 in a virtual machine.
 
 ## Check your download
 
 | File | SHA-256 |
 |---|---|
-| `DonSS.exe` | `b1ccd7fdffa659b2de7759c5e7317d52734e7ad14909ce5748e250c293cabdf2` |
-| `DonSS-mac.zip` | `ee0bda35287dbf9b5d5ccbbabaa0937302e8580e5dd9fee35c8cefe81ed348c3` |
+| `DonSS.exe` | `86b219d9075e151905437be89f7794f9513d19d4bb6af2dab0ee56b96892ad1c` |
+| `DonSS-mac.zip` | `2f73d810d6661c39c1059dd03614c991546da103bd8244d0a2fd501d04b55050` |
 
 Download it only from this page. The source code is not public. All rights reserved.
