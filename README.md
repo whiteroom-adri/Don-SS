@@ -36,6 +36,7 @@ It only reads: it does not change or delete files. It looks at Minecraft while i
 |---|---|
 | Licence server | the code, the version of Don SS, Windows or Mac |
 | Modrinth | fingerprints of the mods and mod ids, only if the option is on |
+| VirusTotal | the fingerprint of one file, only when someone presses its button in the report |
 
 The report is not sent anywhere: the player decides whether to share it.
 
@@ -43,13 +44,13 @@ The report is not sent anywhere: the player decides whether to share it.
 
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
-- Version 4.2 is a beta: scanned on a Mac, compiled for Windows but not run there yet. Version 4.1, with the same checks, was run on Windows 11 in a virtual machine.
+- Version 4.3 is a beta: run on Windows 11 in a virtual machine, not yet on a gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
 
 ## Check your download
 
 | File | SHA-256 |
 |---|---|
-| `DonSS.exe` | `86b219d9075e151905437be89f7794f9513d19d4bb6af2dab0ee56b96892ad1c` |
-| `DonSS-mac.zip` | `2f73d810d6661c39c1059dd03614c991546da103bd8244d0a2fd501d04b55050` |
+| `DonSS.exe` | `6507b0a9fb65b7c8ca924702b46161ed179c979a7a5e4fa1f51a831af982e607` |
+| `DonSS-mac.zip` | `72e83c208f5df07b92e8a533237c89e7bdd8348d4b594edd835d826b34c7706c` |
 
 Download it only from this page. The source code is not public. All rights reserved.
