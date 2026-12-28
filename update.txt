@@ -1,0 +1,22 @@
+firma 55vErQMSyJUE9hCIbl7Q1V80HTSZOybRy3VZdCwZtrSAmhrJIG116axlbsLQaDgmK91yo645dB9NdXbGV81SAQ==
+[
+ {
+  "version": "5.0",
+  "beta": true,
+  "notes": [
+   "Don SS can update itself with one click",
+   "Verifies the reports of every version from 4.0 on",
+   "Fewer false alarms, and more time for new programs on slow disks"
+  ],
+  "files": {
+   "DonSS-mac.zip": {
+    "size": 8823228,
+    "sha256": "1d9295807e13edd7471042569481f88d7db14809ab250324f0693ab81ebc2216"
+   },
+   "DonSS.exe": {
+    "size": 11038208,
+    "sha256": "7751e5e565b9fdc59803910cfc5b2f859fa4ab75b94064c15b8e9c6d3db27675"
+   }
+  }
+ }
+]
