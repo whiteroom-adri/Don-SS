@@ -2,7 +2,7 @@
 
 A Minecraft screenshare tool for server staff. It looks for cheats in the open game, in files and in the traces left on the computer, then shows a report to read together.
 
-**[Download the latest version](https://github.com/whiteroom-adri/Don-SS/releases)** for Windows 10 and 11 (64-bit) or Mac (macOS 13 or later).
+**[Download the latest version](https://github.com/whiteroom-adri/Don-SS/releases/latest)** for Windows 10 and 11 (64-bit) or Mac (macOS 13 or later).
 
 ![Report with example data](result.png)
 
@@ -44,13 +44,16 @@ The report is not sent anywhere: the player decides whether to share it.
 
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
-- Version 4.3 is a beta: run on Windows 11 in a virtual machine, not yet on a gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
+- Version 4.3 was run on Windows 11 in a virtual machine and on one real gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
+- Version 4.4 is a beta: its new checks have not been run on a real Windows PC yet.
 
 ## Check your download
 
-| File | SHA-256 |
-|---|---|
-| `DonSS.exe` | `6507b0a9fb65b7c8ca924702b46161ed179c979a7a5e4fa1f51a831af982e607` |
-| `DonSS-mac.zip` | `72e83c208f5df07b92e8a533237c89e7bdd8348d4b594edd835d826b34c7706c` |
+| Version | File | SHA-256 |
+|---|---|---|
+| 4.3 | `DonSS.exe` | `6507b0a9fb65b7c8ca924702b46161ed179c979a7a5e4fa1f51a831af982e607` |
+| 4.3 | `DonSS-mac.zip` | `72e83c208f5df07b92e8a533237c89e7bdd8348d4b594edd835d826b34c7706c` |
+| 4.4 beta | `DonSS.exe` | `645d9a3385641f216aed22cade1c382889da75b12d9196dfb48c883a3cd6b2c4` |
+| 4.4 beta | `DonSS-mac.zip` | `1c788d4de347c70901c22a2f0f76e7eb0b71e2ca78199a3c9931dcb3a85a52ad` |
 
 Download it only from this page. The source code is not public. All rights reserved.
