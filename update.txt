@@ -1,4 +1,4 @@
-firma 55vErQMSyJUE9hCIbl7Q1V80HTSZOybRy3VZdCwZtrSAmhrJIG116axlbsLQaDgmK91yo645dB9NdXbGV81SAQ==
+firma tngqXiJK/reHGYaWpDtGW7yxyGGTCVh0nTSDKTTw4KoDUVUr6VeGFnxRHEMLNjIeqRfKis36qEJH1+dmpYtSAg==
 [
  {
   "version": "5.0",
@@ -16,6 +16,25 @@ firma 55vErQMSyJUE9hCIbl7Q1V80HTSZOybRy3VZdCwZtrSAmhrJIG116axlbsLQaDgmK91yo645dB
    "DonSS.exe": {
     "size": 11038208,
     "sha256": "7751e5e565b9fdc59803910cfc5b2f859fa4ab75b94064c15b8e9c6d3db27675"
+   }
+  }
+ },
+ {
+  "version": "5.1",
+  "beta": true,
+  "notes": [
+   "Fewer false alarms: Lunar Client, Modrinth App, Visual Studio",
+   "Shows what unsigned programs and scripts can do",
+   "Finds registry records that were closed or had their date erased"
+  ],
+  "files": {
+   "DonSS-mac.zip": {
+    "size": 8868512,
+    "sha256": "288efcdbf414ad1162736bcdcddb608a533e95b1dbb46375f8482efdd402324b"
+   },
+   "DonSS.exe": {
+    "size": 11112448,
+    "sha256": "2cba64dd4ec5cdea2934c286324ea0d378a49cb2d2c6f54305c54e87c7a82872"
    }
   }
  }
