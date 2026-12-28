@@ -30,7 +30,7 @@ It is not signed with a paid certificate, so the system shows a warning.
 
 ## What it reads and what it sends
 
-It only reads: it does not change or delete files. It looks at Minecraft while it is open, mods, programs, archives, scripts and logs, traces of programs run and deleted files, and a list of cheat sites in the browser history. The full list is on its first screen, under *What it reads, in detail*.
+It only reads: it does not change or delete files. It looks at Minecraft while it is open (from version 4.6 on Windows, as soon as Don SS is opened), mods, programs, archives, scripts and logs, traces of programs run and deleted files, and a list of cheat sites in the browser history. The full list is on its first screen, under *What it reads, in detail*.
 
 | Sent to | What |
 |---|---|
@@ -45,7 +45,7 @@ The report is not sent anywhere: the player decides whether to share it.
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
 - Version 4.3 was run on Windows 11 in a virtual machine and on one real gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
-- Versions 4.4 and 4.5 are betas: their new checks have not been run on a real Windows PC yet.
+- Versions 4.4, 4.5 and 4.6 are betas: their new checks have not been run on a real Windows PC yet.
 - Cheats on a second PC or on a DMA card do not open the game, so they are much harder to find.
 
 ## Check your download
@@ -58,5 +58,7 @@ The report is not sent anywhere: the player decides whether to share it.
 | 4.4 beta | `DonSS-mac.zip` | `1c788d4de347c70901c22a2f0f76e7eb0b71e2ca78199a3c9931dcb3a85a52ad` |
 | 4.5 beta | `DonSS.exe` | `dd3e493e81cdc4aaf140be244f4d53edda8f730972e6eeabff72f237e1510772` |
 | 4.5 beta | `DonSS-mac.zip` | `99ef209bec8bab287e2a1793c60ffd605cc70ad6727eceaaac8c6b8a0816710a` |
+| 4.6 beta | `DonSS.exe` | `66ac36469f726230484d693e9764fd1bca46b31481801688fbc6500788ef5341` |
+| 4.6 beta | `DonSS-mac.zip` | `b371eff73c18ea534083ba2cdfdad3f7de48088e3f30b4906d63c4912f767159` |
 
 Download it only from this page. The source code is not public. All rights reserved.
