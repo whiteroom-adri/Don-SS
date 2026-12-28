@@ -28,12 +28,17 @@ It is not signed with a paid certificate, so the system shows a warning.
 - **Windows:** *More info*, then *Run anyway*, then *Yes* to the administrator prompt.
 - **Mac:** unzip it and open **Don SS**. When macOS blocks it, go to *System Settings*, *Privacy & Security*, *Open Anyway*. To see every trace, also enable it in *Full Disk Access* and reopen it.
 
+## Updates
+
+From version 5.0 Don SS looks for a newer version when it opens and shows *Update and restart*. It never updates on its own or during a check. It accepts only files listed in `update.txt`, which is signed. Older versions must be replaced by hand.
+
 ## What it reads and what it sends
 
 It only reads: it does not change or delete files. It looks at Minecraft while it is open (from version 4.6 on Windows, as soon as Don SS is opened), mods, programs, archives, scripts and logs, traces of programs run and deleted files, and a list of cheat sites in the browser history. The full list is on its first screen, under *What it reads, in detail*.
 
 | Sent to | What |
 |---|---|
+| GitHub | from version 5.0, when the window opens: a request for the list of versions, with nothing about the player or the PC |
 | Licence server | the code, the version of Don SS, Windows or Mac |
 | Modrinth | fingerprints of the mods and mod ids, only if the option is on |
 | VirusTotal | the fingerprint of one file, only when someone presses its button in the report |
@@ -45,7 +50,7 @@ The report is not sent anywhere: the player decides whether to share it.
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
 - Version 4.3 was run on Windows 11 in a virtual machine and on one real gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
-- Versions 4.4, 4.5, 4.6, 4.7 and 4.9 are betas: their new checks have not been run on a real Windows PC yet.
+- Versions 4.4, 4.5, 4.6, 4.7, 4.9 and 5.0 are betas. 4.7 and 4.9 were run on a real Windows PC, 5.0 not yet.
 - Cheats on a second PC or on a DMA card do not open the game, so they are much harder to find.
 
 ## Check your download
@@ -64,5 +69,7 @@ The report is not sent anywhere: the player decides whether to share it.
 | 4.7 beta | `DonSS-mac.zip` | `4ff7314b5718b0fc66fce50fb8196f07e6f3834c45cb3879834ac15dd02c909b` |
 | 4.9 beta | `DonSS.exe` | `7b18de9535419b6a174664aa25257de54fdc42eaf487ef00db2d40431b48090f` |
 | 4.9 beta | `DonSS-mac.zip` | `54b4450b53156008b03016bcfd29d69ce99908981e59e8e9d2bca99431fb68db` |
+| 5.0 beta | `DonSS.exe` | `7751e5e565b9fdc59803910cfc5b2f859fa4ab75b94064c15b8e9c6d3db27675` |
+| 5.0 beta | `DonSS-mac.zip` | `1d9295807e13edd7471042569481f88d7db14809ab250324f0693ab81ebc2216` |
 
 Download it only from this page. The source code is not public. All rights reserved.
