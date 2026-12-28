@@ -45,7 +45,7 @@ The report is not sent anywhere: the player decides whether to share it.
 - No tool finds everything, and an empty report does not prove that a computer is clean. Always watch the live screen too.
 - What appears under *To check* is a clue, not proof.
 - Version 4.3 was run on Windows 11 in a virtual machine and on one real gaming PC. The checks on screens and the TPM chip were only tried with made-up data.
-- Versions 4.4, 4.5 and 4.6 are betas: their new checks have not been run on a real Windows PC yet.
+- Versions 4.4, 4.5, 4.6 and 4.7 are betas: their new checks have not been run on a real Windows PC yet.
 - Cheats on a second PC or on a DMA card do not open the game, so they are much harder to find.
 
 ## Check your download
@@ -60,5 +60,7 @@ The report is not sent anywhere: the player decides whether to share it.
 | 4.5 beta | `DonSS-mac.zip` | `99ef209bec8bab287e2a1793c60ffd605cc70ad6727eceaaac8c6b8a0816710a` |
 | 4.6 beta | `DonSS.exe` | `66ac36469f726230484d693e9764fd1bca46b31481801688fbc6500788ef5341` |
 | 4.6 beta | `DonSS-mac.zip` | `b371eff73c18ea534083ba2cdfdad3f7de48088e3f30b4906d63c4912f767159` |
+| 4.7 beta | `DonSS.exe` | `e71ef007e46ee282f34fe786430787208040666b0b548190f935272f8b7d95f9` |
+| 4.7 beta | `DonSS-mac.zip` | `4ff7314b5718b0fc66fce50fb8196f07e6f3834c45cb3879834ac15dd02c909b` |
 
 Download it only from this page. The source code is not public. All rights reserved.
